@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Green Diet Tracker & Social",
+  "description": "A comprehensive green diet tracking application with real-time social features, nutrition diary, AI-powered food analysis, and TensorFlow Lite predictions.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
